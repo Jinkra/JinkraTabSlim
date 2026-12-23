@@ -1,0 +1,1 @@
+{"id":"jinkra-tabslim","name":"JinkraTabSlim","version":"1.1.1","description":"Merge identical TAB updates to save bandwidth; two columns from 15 players","authors":["Jinkra"],"dependencies":[{"id":"tab","optional":false},{"id":"velocity-scoreboard-api","optional":false}],"main":"cn.slatt.tabslim.TabSlimPlugin"}
