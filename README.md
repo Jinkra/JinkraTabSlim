@@ -18,7 +18,7 @@ TAB 的动态称号会给每个玩家各发一份相同的更新，人一多，�
 
 ## 安装
 
-编译出 jar，放进代理的 `plugins` 文件夹，重启。
+从 [Releases](https://github.com/Jinkra/JinkraTabSlim/releases) 下载 `JinkraTabSlim.jar`，放进代理的 `plugins` 文件夹，重启。
 
 旧名 SlattTabSlim。换的时候删掉旧 jar，**不要两个一起装**。
 
